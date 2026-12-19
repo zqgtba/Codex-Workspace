@@ -1,2 +1,2 @@
 # Codex-Workspace
-Developed by gpt
+Developed by gpt.
